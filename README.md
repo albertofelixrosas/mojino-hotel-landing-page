@@ -51,6 +51,8 @@ npm run preview
 
 ```text
 .
+├── public/
+│   └── ISOTIPO.png    # Archivos estáticos copiados directamente a la compilación
 ├── src/
 │   ├── App.tsx         # Contenido y componentes de la página
 │   ├── main.tsx        # Punto de entrada de React
@@ -59,7 +61,7 @@ npm run preview
 └── package.json        # Dependencias y comandos npm
 ```
 
-Las imágenes de marca y otras imágenes estáticas se encuentran actualmente en la raíz del proyecto.
+Los archivos estáticos que se solicitan desde la raíz del sitio (por ejemplo, `/ISOTIPO.png`) deben colocarse en `public/`. Vite los copia a la raíz del directorio de compilación (`dist/`).
 
 ## Comandos disponibles
 
